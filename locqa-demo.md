@@ -28,9 +28,9 @@ with tempfile.TemporaryDirectory() as folder:
     for line, expected in [("name, сыйлығың дайын!", 1), ("{name}, сыйлығың дайын!", 0)]:
         write_arb("kk", line, "Монеталар: {count}")
         run = subprocess.run(
-            [sys.executable, "-m", "locqa", "check", "--source", "ru.arb",
+            [sys.executable, "-m", "locqa", "check", "--lang", "en", "--source", "ru.arb",
              "--target", "kk.arb", "--out", "report.json", "--fail-on", "high"],
-            cwd=root, env=env,
+            cwd=root, env=env, check=False,
         )
         report = json.loads((root / "report.json").read_text(encoding="utf-8"))
         assert run.returncode == expected
@@ -38,6 +38,8 @@ with tempfile.TemporaryDirectory() as folder:
 ```
 
 The first run exits with code 1 and reports one `placeholder_mismatch`. The second exits with code 0. This checks placeholder integrity. A fluent speaker should still review the wording.
+
+[What if a green build still shows “name”?](https://github.com/talentlesssghoul/locqa/tree/main/examples/greeting) Compare the same mistake with a baseline and a real fix.
 
 ### Bring one bug
 

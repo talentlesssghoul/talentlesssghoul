@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 286" width="1120" height="286" role="img" aria-labelledby="title desc">
+  <title id="title">talentlesssghoul · Talentless Studio</title>
+  <desc id="desc">An evening in the mountains. An order for one soup has produced two tickets, 042 and 043.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#13152d"/>
+      <stop offset=".58" stop-color="#24204b"/>
+      <stop offset="1" stop-color="#714184"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#b981ea" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#b981ea" stop-opacity="0"/>
+    </radialGradient>
+    <path id="star" d="M-3-11h6v8h8v6H3v8h-6V3h-8v-6h8z"/>
+    <path id="spark" d="M0-28 5-6 23-9 8 1 22 9 5 6 0 28-5 6-23 9-8-1-22-9-5-6Z"/>
+    <g id="bowl">
+      <path fill="#ff9b68" d="M16 15h48v6H16z"/>
+      <path fill="#fff8e9" d="M7 20H73V27H66V34H59V41H51V46H29V41H21V34H14V27H7Z"/>
+      <path fill="#c6a3ff" d="M54 27H66V34H59V41H51V46H29V41H45V34H54Z"/>
+      <path fill="#f4d8ff" d="M18 49H62V53H18Z"/>
+      <path fill="none" stroke="#cfc9ef" stroke-width="4" d="M26 10V4H21V-3H26V-9M42 10V1H37V-7H42V-14M58 10V4H53V-3H58V-9"/>
+      <path fill="#b9f284" d="M31 10h8v6h-8zm14 3h7v5h-7z"/>
+    </g>
+    <g id="ticket">
+      <path fill="#291d47" d="M5 6h89v117H5z"/>
+      <path fill="#fff9eb" d="M0 0H88V117L80 111L72 117L64 111L56 117L48 111L40 117L32 111L24 117L16 111L8 117L0 111Z"/>
+      <path fill="#e5dcef" d="M0 0H88V21H0Z"/>
+      <path fill="#383156" d="M14 67H72V71H14zm0 11H53v4H14zm0 13h6v8h-6zm10 0h3v8h-3zm7 0h4v8h-4zm9 0h7v8h-7zm12 0h4v8h-4zm8 0h3v8h-3zm7 0h6v8h-6z"/>
+    </g>
+    <clipPath id="edge"><rect width="1120" height="286" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1120" height="286" fill="url(#sky)"/>
+    <ellipse cx="897" cy="175" rx="348" ry="232" fill="url(#light)"/>
+    <g fill="#e1d6ff" opacity=".8">
+      <path d="M24 83h4v4h-4zm133-61h3v3h-3zm85 17h4v4h-4zm139-21h3v3h-3zm62 55h3v3h-3zm56-41h6v6h-6zm117 46h3v3h-3zm75-59h4v4h-4zm37 103h5v5h-5zm63-94h4v4h-4zm143-6h3v3h-3zm130 46h5v5h-5zm24-46h4v4h-4zm10 89h4v4h-4zm-34 57h3v3h-3z"/>
+      <use xlink:href="#star" transform="translate(572 42) scale(.54)"/>
+      <use xlink:href="#star" transform="translate(659 124) scale(.4)"/>
+      <use xlink:href="#star" transform="translate(1050 31) scale(.72)"/>
+    </g>
+    <path fill="#664588" d="M0 266H132V252H156V240H204V232H228V239H245V247H294V255H372V247H428V231H448V214H474V224H510V235H562V218H588V201H609V211H647V221H716V204H762V180H812V188H884V206H965V188H1020V161H1050V143H1078V130H1100V121H1120V286H0Z"/>
+    <path fill="#39305e" d="M0 228H34V238H90V251H144V264H290V254H330V246H370V259H460V250H539V235H607V222H650V203H682V186H704V175H722V164H742V183H758V192H784V205H905V221H966V208H1017V188H1048V176H1088V160H1120V286H0Z"/>
+    <path fill="#17162f" d="M0 258H48V266H120V278H309V268H384V263H473V256H542V246H633V233H676V223H746V235H804V243H938V255H1016V243H1055V233H1100V227H1120V286H0Z"/>
+    <g font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="19" font-weight="600" letter-spacing="2">
+      <use xlink:href="#spark" fill="#ccf885" transform="translate(66 60) rotate(32) scale(.75)"/>
+      <text x="99" y="67" fill="#dfd5ff">TALENTLESS STUDIO</text>
+    </g>
+    <text x="46" y="153" font-family="Georgia, 'DejaVu Serif', serif" font-size="77" font-weight="bold" letter-spacing="-3.4" textLength="575" lengthAdjust="spacingAndGlyphs" fill="#fff8ed">talentlesssghoul</text>
+    <text x="51" y="207" font-family="system-ui, sans-serif" font-size="25" letter-spacing=".2" fill="#ebdcff">Games and developer tools from Kazakhstan</text>
+    <g>
+      <g transform="translate(0 -16)">
+      <path fill="#15172d" d="M758 55H1016V72H1028V100H1016V113H758V100H746V70H758Z"/>
+      <path fill="#b899f4" d="M750 53H1016V62H1025V93H750Z"/>
+      <path fill="#8160b0" d="M750 82H1025V96H750Z"/>
+      <path fill="#2d2449" d="M766 73H1000V87H766Z"/>
+      <path fill="#d5fe8f" d="M1007 65H1016V74H1007Z"/>
+      <use xlink:href="#ticket" x="782" y="80"/>
+      <use xlink:href="#ticket" x="898" y="80"/>
+      <g fill="#231f3d" font-family="ui-monospace, Consolas, monospace" font-size="27" font-weight="bold" letter-spacing="1">
+        <text x="799" y="135">042</text><text x="915" y="135">043</text>
+      </g>
+      </g>
+      <path fill="#0f1024" d="M730 263H1043V286H730Z"/>
+      <path fill="#956dd9" d="M722 255H1050V264H722Z"/>
+      <use xlink:href="#bowl" x="788" y="202"/>
+      <use xlink:href="#bowl" x="902" y="202"/>
+      <use xlink:href="#spark" fill="#ccf885" transform="translate(699 81) rotate(28) scale(.92)"/>
+      <use xlink:href="#star" fill="#ebe3ff" transform="translate(1055 105) scale(.73)"/>
+    </g>
+  </g>
+</svg>

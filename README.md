@@ -1,19 +1,25 @@
-# talentlesssghoul · Talentless Studio
+[![talentlesssghoul at Talentless Studio. One order, two tickets. Try the offline demo.](ticket-counter.svg)](https://github.com/talentlesssghoul/talentless-council#try-it-offline)
 
-I build games and tools for people who ship software. Based in Kazakhstan.
+I build games and developer tools at [Talentless Studio](https://github.com/Talentless-Studio) in Kazakhstan. I like bugs you can reproduce in a minute.
 
-### Can you trace a decision back to the argument that changed it?
+[Русский](https://github.com/talentlesssghoul/talentlesssghoul/blob/main/README.ru.md) · [Work with the studio](https://talentless.studio/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=en)
 
-[**Talentless Council**](https://github.com/talentlesssghoul/talentless-council) runs independent proposals and blind reviews across text-based model CLIs. Open the [offline demo](https://github.com/talentlesssghoul/talentless-council/releases/download/v0.1.0/index.html) in your browser and trace a disagreement before revealing the authors. The demo uses scripted replies.
+### One order, two soups
 
-[![Council example](https://raw.githubusercontent.com/talentlesssghoul/talentless-council/main/preview.png)](https://github.com/talentlesssghoul/talentless-council)
+The kitchen printed ticket 042. The reply never reached the app. Three reviewers considered a retry, and the final decision cited every proposal. So why did ticket 043 print?
 
-### When the game literally calls you “name”
+[**Try the offline Council demo**](https://github.com/talentlesssghoul/talentless-council#try-it-offline) · [Read the experiment](https://github.com/talentlesssghoul/talentless-council/blob/main/lost-reply.md)
 
-One missing pair of braces turns `{name}` into the same nickname for every player. [**locqa**](https://github.com/talentlesssghoul/locqa) catches Flutter ARB mistakes before release, with extra checks for Kazakh. Try [the two-string example](https://github.com/talentlesssghoul/talentlesssghoul/blob/main/locqa-demo.md) or use the [GitHub Action](https://github.com/talentlesssghoul/locqa/blob/main/examples/github-workflow.yml).
+### More things to try
 
-### Bring a bug
+- **[locqa](https://github.com/talentlesssghoul/locqa)** · Drop two braces and the game calls everyone “name”. [Run three Flutter ARB checks](https://github.com/talentlesssghoul/locqa/tree/main/examples/greeting) and see why a green build can still ship the bug.
+- **[Talentless Defence](https://github.com/talentlesssghoul/talentless-defence)** · Two clients get 20 denials each. [Change the timing](https://talentlesssghoul.github.io/talentless-defence/en/score.html) and compare the scores on synthetic data.
+- **[Pult](https://github.com/Talentless-Studio/pult)** · Does splitting audio into different buffer sizes change a limiter’s output? [Compare the samples](https://github.com/Talentless-Studio/.github/blob/main/engineering/audio.md).
 
-What translation bug made it past your build? [Share a tiny example](https://github.com/talentlesssghoul/locqa/issues). Two invented strings and the behavior you expected are enough. Leave private app files and customer data out of reports.
+### Fixes sent upstream
 
-[Studio and project enquiries](https://talentless.studio)
+I sent three fixes to NIH-plug with regression tests. A VST3 plugin could [stay in render mode](https://github.com/robbert-vdh/nih-plug/pull/291) after playback resumed. CLAP [reported latency too early](https://github.com/robbert-vdh/nih-plug/pull/292). Soft Vacuum displayed “4x” and [couldn’t read it back](https://github.com/robbert-vdh/nih-plug/pull/293).
+
+In Freefall I [reproduced a click that looked unsuccessful](https://github.com/walidboulanouar/freefall/issues/3394) even though the result had changed behind another window.
+
+Have a translation that slipped through your checks? [Send an invented example](https://github.com/talentlesssghoul/locqa/issues) with the two strings and the outcome you expected.
