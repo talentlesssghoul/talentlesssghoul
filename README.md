@@ -13,8 +13,9 @@ The kitchen printed ticket 042. The reply never reached the app. Three reviewers
 ### More things to try
 
 - **[locqa](https://github.com/talentlesssghoul/locqa)** · Drop two braces and the game calls everyone “name”. [Run three Flutter ARB checks](https://github.com/talentlesssghoul/locqa/tree/main/examples/greeting) and see why a green build can still ship the bug.
+- **[Browser](https://github.com/Talentless-Studio/talentless-browser#try-both-swaps)** · The same two rows swap places in two different ways. Does the saved button still fix the right bug? [See why text alone can fool you](https://github.com/Talentless-Studio/talentless-control#a-rename-and-a-replacement-look-identical) in Python.
 - **[Talentless Defence](https://github.com/talentlesssghoul/talentless-defence)** · Two clients get 20 denials each. [Change the timing](https://talentlesssghoul.github.io/talentless-defence/en/score.html) and compare the scores on synthetic data.
-- **[Pult](https://github.com/Talentless-Studio/pult)** · Does splitting audio into different buffer sizes change a limiter’s output? [Compare the samples](https://github.com/Talentless-Studio/.github/blob/main/engineering/audio.md).
+- **[Pult](https://github.com/Talentless-Studio/pult)** · An impulse arrives at sample 479. [Find out why sample 499 goes missing](https://github.com/Talentless-Studio/pult#does-buffer-size-change-the-result) when a host resets its limiter between blocks.
 
 ### Fixes sent upstream
 

@@ -13,8 +13,9 @@
 ### Что ещё можно проверить
 
 - **[locqa](https://github.com/talentlesssghoul/locqa/blob/main/README.ru.md)** · Если потерять две скобки, игра назовёт каждого игрока «name». [Пример с казахским переводом](locqa-demo.md) и [три запуска проверки](https://github.com/talentlesssghoul/locqa/tree/main/examples/greeting) показывают, как найти ошибку и убедиться, что её исправили.
+- **[Browser](https://github.com/Talentless-Studio/talentless-browser#try-both-swaps)** · Две строки поменялись местами. Что теперь исправит сохранённая кнопка? [Пример на Python](https://github.com/Talentless-Studio/talentless-control#a-rename-and-a-replacement-look-identical) показывает, почему одного названия недостаточно.
 - **[Talentless Defence](https://github.com/talentlesssghoul/talentless-defence)** · Два клиента получили по 20 отказов. [Измени интервалы](https://talentlesssghoul.github.io/talentless-defence/score.html) и сравни оценки на вымышленных данных.
-- **[Pult](https://github.com/Talentless-Studio/pult)** · Что произойдёт, если один и тот же звук подавать в лимитер блоками разной длины? [Проверка по каждому сэмплу](https://github.com/Talentless-Studio/.github/blob/main/engineering/audio.md).
+- **[Pult](https://github.com/Talentless-Studio/pult)** · Импульс пришёл на отсчёте 479. [Почему пропал отсчёт 499](https://github.com/Talentless-Studio/pult#does-buffer-size-change-the-result), когда хост сбросил лимитер между блоками?
 
 ### Что я отправил авторам проектов
 
