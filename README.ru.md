@@ -10,6 +10,8 @@
 
 [**Скачать сравнение и изменить лимит**](https://github.com/talentlesssghoul/kazakh-llm-lab/releases/latest/download/compare.html) · [Код и результаты по-русски](https://github.com/talentlesssghoul/kazakh-llm-lab/blob/main/README.ru.md) · [Проверить свою модель на 300 вопросах](https://github.com/talentlesssghoul/kazakh-llm-lab/blob/main/METHODS.md#score-your-own-answers)
 
+[Одна буква меняет маршрут. Одно двоеточие меняет выбор поиска](https://talentless.studio/research/kazakh-direction/) · [Открыть демо](https://huggingface.co/spaces/talentlesssghoul/kazakh-direction) · [Код и данные](https://github.com/talentlesssghoul/kazakh-direction)
+
 ### Один заказ, две тарелки супа
 
 Кухня напечатала чек 042, а подтверждение до приложения не дошло. Три рецензента обсудили повторную отправку. Итоговое решение ссылается на все предложения. Откуда тогда взялся чек 043?

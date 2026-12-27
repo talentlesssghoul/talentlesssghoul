@@ -10,6 +10,8 @@ I checked 488 passages. **52 fit** with Qwen3.5-4B and **353 fit** with ISSAI’
 
 [**Try the offline comparison**](https://github.com/talentlesssghoul/kazakh-llm-lab/releases/latest/download/compare.html) · [Kazakh LLM Lab](https://github.com/talentlesssghoul/kazakh-llm-lab) · [Test your own model on 300 questions](https://github.com/talentlesssghoul/kazakh-llm-lab/blob/main/METHODS.md#score-your-own-answers)
 
+[One Letter Changes the Route. One Colon Changes the Ranking.](https://talentless.studio/en/research/kazakh-direction/) · [Try the demo](https://huggingface.co/spaces/talentlesssghoul/kazakh-direction) · [Code and data](https://github.com/talentlesssghoul/kazakh-direction)
+
 ### One order, two soups
 
 The kitchen printed ticket 042. The reply never reached the app. Three reviewers considered a retry, and the final decision cited every proposal. So why did ticket 043 print?
