@@ -2,7 +2,13 @@
 
 Я из Казахстана. В [Talentless Studio](https://github.com/Talentless-Studio) делаю игры и инструменты для разработчиков. Здесь собрал ошибки, которые можно повторить за минуту.
 
-[English](https://github.com/talentlesssghoul/talentlesssghoul/blob/main/README.md) · [Обсудить проект со студией](https://talentless.studio/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=ru)
+[Қазақша](https://github.com/talentlesssghoul/talentlesssghoul/blob/main/README.kk.md) · [English](https://github.com/talentlesssghoul/talentlesssghoul/blob/main/README.md) · [Обсудить проект со студией](https://talentless.studio/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=ru)
+
+### Сколько казахского текста помещается в 128 токенов?
+
+Из 488 отрывков у токенизатора Qwen3.5-4B целиком поместились **52**, а у версии, которую оптимизировала команда ISSAI, — **353**. На английском обе версии вместили по 407.
+
+[**Скачать сравнение и изменить лимит**](https://github.com/talentlesssghoul/kazakh-llm-lab/releases/latest/download/compare.html) · [Код и результаты по-русски](https://github.com/talentlesssghoul/kazakh-llm-lab/blob/main/README.ru.md) · [Проверить свою модель на 300 вопросах](https://github.com/talentlesssghoul/kazakh-llm-lab/blob/main/METHODS.md#score-your-own-answers)
 
 ### Один заказ, две тарелки супа
 
@@ -19,8 +25,10 @@
 
 ### Что я отправил авторам проектов
 
+Генерация QR-кода падала, если подписи SVG были доступны только для чтения. [Предложил исправление](https://github.com/kazuhikoarase/qrcode-generator/pull/137) для обеих сборок JavaScript.
+
 Для NIH-plug открыл три PR с тестами. [Плагин VST3 оставался в режиме рендера](https://github.com/robbert-vdh/nih-plug/pull/291), [CLAP сообщал о задержке не в тот момент](https://github.com/robbert-vdh/nih-plug/pull/292), а [регулятор передискретизации показывал «4x» и не принимал эту же строку](https://github.com/robbert-vdh/nih-plug/pull/293).
 
-Для Freefall [воспроизвёл ошибку](https://github.com/walidboulanouar/freefall/issues/3394), когда результат за другим окном уже изменился, а программа советовала повторить нажатие.
+Для Freefall [воспроизвёл ошибку](https://github.com/walidboulanouar/freefall/issues/3394), когда результат за другим окном уже изменился, а программа советовала повторить нажатие. [Предложил тест](https://github.com/walidboulanouar/freefall/pull/3409#issuecomment-8113810946) на случай, когда во время клика исчезает старая подсказка.
 
 Если у тебя прошла сборка с ошибкой в переводе, [принеси две вымышленные строки](https://github.com/talentlesssghoul/locqa/issues) и напиши, что ожидал увидеть.
